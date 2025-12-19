@@ -10,6 +10,7 @@
 docker ps
 docker volume ls
 ## 2) Ver bases de datos en Postgres (para identificar la de n8n)
+```bash
 docker exec -it postgres_postgres.1.riberkgxr9e8275m4dh95cvyo \
 psql -U postgres -c "\l"
 ## 3) Backup de la BD de n8n (dump comprimido)
