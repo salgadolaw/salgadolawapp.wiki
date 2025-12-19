@@ -51,5 +51,6 @@ docker logs -n 120 $(docker ps -q --filter "name=n8n_n8n_editor" | head -n 1)
 
 
 
-
+9) Revisar logs del editor (migraciones / errores)
+docker logs -n 120 $(docker ps -q --filter "name=n8n_n8n_editor" | head -n 1)
 
